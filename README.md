@@ -5,5 +5,5 @@
 - Target: memahami add, commit, log, dan push
 
 Nama: Rhedy Armando Munthe
-NIM: isi_NIM_kamu
+NIM: 2605112078
 Deskripsi: Repository latihan Git dan GitHub untuk mata kuliah PTIK.
